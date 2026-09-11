@@ -60,3 +60,11 @@ Initial wireframes include:
 4. Meal Details Screen
 
 The wireframes show the planned placement of the major controls and information. The complete wireframes are included in the project outline.
+
+## Wireframe Design
+The Meal Planner wireframe was created to plan the layout and organization of the application before development. I first created a hand-drawn wireframe and then developed a digital version in Canva. The design provides users with a simple weekly view of planned meals, an option to add meals, access to a grocery list, and navigation between the main areas of the application.
+
+
+
+<img width="316" height="572" alt="Screenshot 2026-09-10 9 30 39 PM" src="https://github.com/user-attachments/assets/42190312-9b6a-4e4a-a310-0bb1dbfe5881" />
+
