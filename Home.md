@@ -68,3 +68,33 @@ The Meal Planner wireframe was created to plan the layout and organization of th
 
 <img width="316" height="572" alt="Screenshot 2026-09-10 9 30 39 PM" src="https://github.com/user-attachments/assets/42190312-9b6a-4e4a-a310-0bb1dbfe5881" />
 
+## Database Design and SQLite
+
+### Why Databases Are Important
+
+Databases allow mobile applications to store, organize, retrieve, and update information. For the Meal Planner application, a database could store meals, ingredients, dates, and grocery-list information so that users can access their information when they return to the app.
+
+### Planning the Database with the Wireframe
+
+The wireframe helps identify what information needs to be stored in the database. For example, the Add Meal screen allows a user to enter meal information, while the weekly meal plan displays information that has already been saved. Planning the interface and database together helps connect the user experience with the application's data requirements.
+
+### Using SQLite in Android
+
+SQLite can be used to store structured data locally on an Android device. A basic database process includes:
+
+1. Define the database schema, including tables and columns.
+2. Create and maintain the database.
+3. Add information to the database.
+4. Read stored information.
+5. Update information when changes are made.
+6. Delete information that is no longer needed.
+
+Android also recommends the Room Persistence Library as an abstraction layer over SQLite because it can make database development easier and reduce errors.
+
+### GCP and Future Development
+
+Google Cloud Platform could be considered as the Meal Planner application grows and requires cloud-based services. Cloud resources could support future features such as storing or synchronizing information beyond a single device. Using GCP credits could provide an opportunity to experiment with these cloud services during development without immediately requiring the same investment as a production application.
+
+### Database and App Design
+
+The database and user interface should work together. The wireframe shows what information the user sees and enters, while the database determines how that information is organized and stored behind the scenes.
