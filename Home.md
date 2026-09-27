@@ -126,3 +126,8 @@ The Meal Planner project has continued to progress from the initial planning sta
 - Implement local data storage as appropriate.
 - Test the application and correct identified issues.
 - Continue pushing code and project updates to GitHub in preparation for the final submission.
+
+## Android Application Development
+
+The Meal Planner application has now entered the Android development stage. The initial user interface was created in Android Studio and includes the weekly meal plan, Add Meal button, and Grocery List button. Basic button functionality was also implemented and tested successfully.
+<img width="1919" height="1143" alt="Screenshot 2026-09-27 3 20 06 PM" src="https://github.com/user-attachments/assets/b04a8044-7138-4566-8128-5f343dd5523d" />
