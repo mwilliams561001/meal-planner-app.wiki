@@ -98,3 +98,31 @@ Google Cloud Platform could be considered as the Meal Planner application grows 
 ### Database and App Design
 
 The database and user interface should work together. The wireframe shows what information the user sees and enters, while the database determines how that information is organized and stored behind the scenes.
+
+## Project Update and Version Changelog
+
+The Meal Planner project has continued to progress from the initial planning stage into the design and development stage. The project documentation now includes application design, wireframes, database planning, and the planned use of SQLite for local data storage.
+
+### Previous Version - Initial Planning
+
+- Created the Meal Planner project concept and identified the problem the application will address.
+- Defined the platform, planned functionality, and front-end and back-end requirements.
+- Created the GitHub repository, README, and project Wiki.
+- Created the initial hand-drawn and digital wireframes.
+
+### Current Version - Design and Development
+
+- Updated the Wiki with the Meal Planner wireframe and application design information.
+- Added database and SQLite planning to the project documentation.
+- Identified how the user interface and database will work together.
+- Updated the README and project documentation to reflect current progress.
+- Prepared the project for the next stage of Android development.
+
+### Future Version - Development and Finalization
+
+- Begin implementing the Meal Planner interface in Android.
+- Develop functionality for adding and viewing meals.
+- Continue developing the grocery list feature.
+- Implement local data storage as appropriate.
+- Test the application and correct identified issues.
+- Continue pushing code and project updates to GitHub in preparation for the final submission.
