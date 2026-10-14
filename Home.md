@@ -38,15 +38,14 @@ The application will be developed for the Android mobile platform.
 
 ## V. Functionality
 
-The Meal Planner application is planned to include the following functions:
+The Meal Planner application includes the following features:
 
-- View a weekly meal plan.
-- Add a meal to a selected day.
-- Edit a previously entered meal.
-- Remove a meal that is no longer needed.
-- View saved meals in an organized format.
-- Save meal-planning information so the user does not have to recreate the plan each time the application is opened.
-- Additional features may be added later if they fit the course requirements and can be completed within the term.
+- Displays a weekly meal planning interface.
+- Allows users to enter and save meals.
+- Stores meal information locally using SharedPreferences.
+- Allows users to view previously saved meals.
+- Provides Add Meal and View Grocery List buttons.
+- Retains saved meal information when the application is reopened.
 
 ## VI. Design and Wireframes
 
