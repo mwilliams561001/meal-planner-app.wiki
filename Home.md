@@ -131,3 +131,5 @@ The Meal Planner project has continued to progress from the initial planning sta
 ## Android Application Development
 
 The Meal Planner application was developed using Android Studio and Java. The application includes a weekly meal planning interface, an Add Meal button, and a View Grocery List button. Users can enter and save meals, view previously saved meals, and retain their information using SharedPreferences for local storage. The application was successfully built and tested using the Android emulator. The completed source code has also been uploaded to GitHub.
+<img width="1919" height="1143" alt="Screenshot 2026-09-27 3 20 06 PM" src="https://github.com/user-attachments/assets/b04a8044-7138-4566-8128-5f343dd5523d" />
+
