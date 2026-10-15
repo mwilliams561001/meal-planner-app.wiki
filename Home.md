@@ -136,3 +136,11 @@ The Meal Planner application was developed using Android Studio and Java. The ap
 ## Final Application Download
 Scan the QR code below to download the Meal Planner Android application.
 <img width="450" height="450" alt="qrcode_github com" src="https://github.com/user-attachments/assets/3d933375-ef7c-47d5-9220-5ee691100735" />
+
+## Final Project Reflection
+
+Developing the Meal Planner application helped me better understand the Android application development process. Throughout this project, I learned how to design an interface, write Java code, implement button functionality, and use SharedPreferences to save meal information locally.
+
+One of the biggest challenges was troubleshooting development issues and making sure the application worked correctly. Testing the application in the Android emulator helped me identify and correct problems.
+
+Overall, this project gave me hands-on experience with Android Studio, GitHub, application design, and testing. I was able to take my initial idea and turn it into a working Android application.
